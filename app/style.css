@@ -1,0 +1,164 @@
+/* style.css — tampilan AnggaranKita: hijau daun + krem hangat, kartu putih,
+   kontras tinggi, layout 2 kolom di desktop dan 1 kolom di HP. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f2f5f1;
+  color: #1d2b26;
+  line-height: 1.5;
+}
+
+a { color: #1e6b47; }
+
+.topbar {
+  background: #1e4d38;
+  color: #fff;
+  padding: 12px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+.brand small { display: block; font-size: 12px; font-weight: 400; opacity: 0.85; }
+
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.nav-link {
+  color: #d7e8dd;
+  text-decoration: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.nav-link:hover { background: #2e6b4f; color: #fff; }
+.nav-link.active { background: #f2b705; color: #1d2b26; }
+
+main { max-width: 1080px; margin: 0 auto; padding: 18px 18px 40px; }
+
+.hero { margin: 6px 0 16px; }
+.hero h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.5px; }
+.hero-sub { margin: 0; color: #44544c; font-size: 16px; max-width: 760px; }
+
+.card {
+  background: #fff;
+  border: 1px solid #dde5df;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(20, 40, 30, 0.06);
+}
+.card h2 { font-size: 18px; margin: 0 0 8px; }
+.muted { color: #5c6b64; font-size: 14px; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.stat { margin: 0; padding: 16px; }
+.stat-label { display: block; font-size: 13px; color: #5c6b64; font-weight: 600; }
+.stat-num { display: block; font-size: 24px; margin: 6px 0 2px; letter-spacing: -0.5px; }
+.stat-note { font-size: 12px; color: #7a8a82; }
+.green { color: #1e7a4c; }
+.red { color: #b3372a; }
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 16px;
+}
+.grid2 .card { margin-bottom: 16px; }
+canvas { display: block; margin: 8px auto 0; max-width: 100%; }
+
+.bar {
+  height: 14px;
+  background: #e7ede8;
+  border-radius: 99px;
+  overflow: hidden;
+  margin: 10px 0 6px;
+}
+.bar-fill { height: 100%; border-radius: 99px; }
+
+.tbl { width: 100%; border-collapse: collapse; font-size: 15px; }
+.tbl th, .tbl td { text-align: left; padding: 9px 8px; border-bottom: 1px solid #e7ede8; }
+.tbl th { color: #5c6b64; font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; }
+.tbl .num { text-align: right; white-space: nowrap; }
+.tbl tfoot td { border-bottom: none; }
+
+.filter-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+.filter-row label { font-weight: 600; }
+
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.form label { display: block; font-size: 14px; font-weight: 600; color: #44544c; }
+.form input, .form select {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #c8d2cb;
+  border-radius: 9px;
+  background: #fff;
+  color: #1d2b26;
+}
+.form button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 11px 22px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  background: #1e7a4c;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.form button:hover { background: #16603c; }
+.form-msg { color: #1e7a4c; font-weight: 600; margin: 10px 0 0; }
+
+.budget-list, .goals-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.budget-item, .goal-item { margin-bottom: 16px; }
+.budget-head, .budget-foot { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.budget-name { font-weight: 700; font-size: 16px; }
+.budget-nums { font-size: 14px; color: #44544c; white-space: nowrap; }
+.budget-foot { font-size: 13px; color: #5c6b64; margin-top: 2px; }
+.ok { color: #1e7a4c; font-weight: 700; }
+.watch { color: #9a6b00; font-weight: 700; }
+.warn { color: #b3372a; font-weight: 700; }
+
+.goal-nums { font-size: 16px; margin: 6px 0 0; }
+
+.tips-list { margin: 8px 0 0; padding-left: 20px; }
+.tips-list li { margin-bottom: 10px; }
+
+footer {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 18px 28px;
+  color: #7a8a82;
+  font-size: 13px;
+}
+
+@media (max-width: 860px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .grid2 { grid-template-columns: 1fr; }
+  .budget-list, .goals-list { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 23px; }
+  .stat-num { font-size: 20px; }
+}
+
+@media (max-width: 520px) {
+  .cards { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .form { grid-template-columns: 1fr; }
+  .tbl { font-size: 13px; }
+  .tbl th, .tbl td { padding: 7px 4px; }
+  main { padding: 12px 12px 30px; }
+  .brand { font-size: 19px; }
+}
